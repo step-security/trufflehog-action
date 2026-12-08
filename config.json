@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "trufflesecurity/trufflehog",
+    "synced_tag": "v3.95.9",
+    "synced_commit": "27b0417c16317ca9a472a9a8092acce143b49c55",
+    "archived": false
+  }
+}
